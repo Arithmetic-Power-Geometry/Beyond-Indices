@@ -177,15 +177,7 @@ Additional source modules may be present according to the analysis implementatio
 
 If you use the software, reproducibility workflow, or Beyond Indices framework, please cite:
 
-**Akhtar, M. A. K. (2026). *Beyond Indices: A General Theory of Predictive Information Loss under Scientific Measurement Compression* (Version V1). Zenodo.**  
-**DOI:** 10.5281/zenodo.22146872
-
-The repository also includes `CITATION.cff` so that compatible repository interfaces can expose structured citation metadata.
-
-## Related resources
-
-- **Source repository:** https://github.com/Arithmetic-Power-Geometry/Beyond-Indices
-- **Archived research object:** https://doi.org/10.5281/zenodo.22146872
+Akhtar, M. A. K. (2026). Beyond Indices: A General Theory of Predictive Information Loss under Scientific Measurement Compression (Version V1). Zenodo. https://doi.org/10.5281/zenodo.22146872
 
 ## License
 
