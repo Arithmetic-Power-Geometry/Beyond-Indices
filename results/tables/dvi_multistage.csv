@@ -1,0 +1,2 @@
+stage,auc_index,auc_category,auc_additional_loss,logloss_additional_loss,brier_additional_loss
+nasal-index-to-type,0.5367676767676768,0.4827272727272727,0.054040404040404055,-0.0034487370577280796,-0.0017385667212695133

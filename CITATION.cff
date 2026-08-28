@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or the Beyond Indices framework, please cite it as below."
+title: "Beyond Indices: A General Theory of Predictive Information Loss under Scientific Measurement Compression"
+type: software
+authors:
+  - family-names: "Akhtar"
+    given-names: "Mohammad Amir Khusru"
+date-released: "2026-08-28"
+repository-code: "https://github.com/Arithmetic-Power-Geometry/Beyond-Indices"
+doi: "10.5281/zenodo.22146872"
+url: "https://doi.org/10.5281/zenodo.22146872"
+license: "Apache-2.0"
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: "Akhtar"
+      given-names: "Mohammad Amir Khusru"
+  title: "Beyond Indices: A General Theory of Predictive Information Loss under Scientific Measurement Compression"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.22146872"
+  url: "https://doi.org/10.5281/zenodo.22146872"
